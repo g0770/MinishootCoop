@@ -1,0 +1,5 @@
+dist/
+respaldo/
+test/game/
+test/out/
+__pycache__/
